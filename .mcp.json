@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kloudboard": {
+      "type": "http",
+      "url": "https://app.kloudboard.com/mcp"
+    }
+  }
+}
